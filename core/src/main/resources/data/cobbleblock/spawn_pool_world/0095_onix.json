@@ -7,20 +7,25 @@
       "id": "onix-1",
       "pokemon": "onix",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:volcanic"
+      ],
       "bucket": "uncommon",
-      "weight": 5.52,
       "level": "14-39",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "neededNearbyBlocks": [
-          "minecraft:basalt",
-          "minecraft:magma_block",
-          "#c:stones"
-        ]
-      }
+      "weight": 55.2
+    },
+    {
+      "id": "onix-2",
+      "pokemon": "onix",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:cave"
+      ],
+      "bucket": "uncommon",
+      "level": "14-39",
+      "weight": 55.2
     }
   ]
 }

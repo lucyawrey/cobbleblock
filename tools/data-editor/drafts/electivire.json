@@ -17,5 +17,24 @@
     ],
     "properties": "",
     "signatureBlocks": []
+  },
+  {
+    "id": "electivire-2",
+    "habitat": "plains",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 0.26,
+    "level": "45-54",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
   }
 ]

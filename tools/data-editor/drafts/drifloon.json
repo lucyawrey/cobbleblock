@@ -17,5 +17,24 @@
     ],
     "properties": "",
     "signatureBlocks": []
+  },
+  {
+    "id": "drifloon-2",
+    "habitat": "plains",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 5.04,
+    "level": "10-35",
+    "timeRange": "night",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
   }
 ]

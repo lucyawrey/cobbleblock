@@ -17,5 +17,24 @@
     ],
     "properties": "",
     "signatureBlocks": []
+  },
+  {
+    "id": "dunsparce-2",
+    "habitat": "plains",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 16.8,
+    "level": "17-42",
+    "timeRange": "any",
+    "dark": true,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
   }
 ]

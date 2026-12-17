@@ -7,16 +7,25 @@
       "id": "cloyster-1",
       "pokemon": "cloyster",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:fishing",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 0.5,
       "level": "26-53",
-      "spawnablePositionType": "fishing",
-      "condition": {
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": true
-      }
+      "weight": 5
+    },
+    {
+      "id": "cloyster-2",
+      "pokemon": "cloyster",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:seafloor",
+        "cobbleblock:reef"
+      ],
+      "bucket": "common",
+      "level": "26-53",
+      "weight": 0.5
     }
   ]
 }

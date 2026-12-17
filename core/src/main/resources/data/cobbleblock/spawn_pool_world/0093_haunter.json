@@ -7,23 +7,32 @@
       "id": "haunter-1",
       "pokemon": "haunter",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:dark_forest"
+      ],
       "bucket": "common",
-      "weight": 0.95,
       "level": "25-41",
-      "spawnablePositionType": "grounded",
+      "weight": 7.6,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
         "neededNearbyBlocks": [
-          "#minecraft:dark_oak_logs",
-          "minecraft:dark_oak_leaves",
-          "minecraft:peony",
-          "minecraft:lilac",
-          "minecraft:rose_bush",
-          "#cobblemon:mansion_blocks",
           "minecraft:netherrack"
         ]
+      }
+    },
+    {
+      "id": "haunter-2",
+      "pokemon": "haunter",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:soul"
+      ],
+      "bucket": "common",
+      "level": "25-41",
+      "weight": 7.6,
+      "condition": {
+        "timeRange": "night"
       }
     }
   ]

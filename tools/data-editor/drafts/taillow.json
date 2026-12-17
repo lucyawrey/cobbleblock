@@ -17,5 +17,24 @@
     ],
     "properties": "",
     "signatureBlocks": []
+  },
+  {
+    "id": "taillow-2",
+    "habitat": "plains",
+    "type": "ground",
+    "bucket": "common",
+    "weight": 9,
+    "level": "2-27",
+    "timeRange": "day",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
   }
 ]

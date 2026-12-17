@@ -17,5 +17,24 @@
     ],
     "properties": "",
     "signatureBlocks": []
+  },
+  {
+    "id": "rhyperior-2",
+    "habitat": "stone",
+    "type": "ground",
+    "bucket": "rare",
+    "weight": 12.5,
+    "level": "44-54",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
   }
 ]

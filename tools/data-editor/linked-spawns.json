@@ -4,9 +4,9 @@
     "abomasnow": "abomasnow-1"
   },
   "abra-2": {
-    "abra": "abra-1",
+    "alakazam": "alakazam-1",
     "kadabra": "kadabra-1",
-    "alakazam": "alakazam-1"
+    "abra": "abra-1"
   },
   "accelgor-3": {
     "shelmet": "shelmet-1",
@@ -312,9 +312,9 @@
     "gloom": "gloom-valencian-1"
   },
   "bellsprout-74": {
-    "bellsprout": "bellsprout-1",
+    "victreebel": "victreebel-1",
     "weepinbell": "weepinbell-1",
-    "victreebel": "victreebel-1"
+    "bellsprout": "bellsprout-1"
   },
   "bewear-75": {
     "stufful": "stufful-1",
@@ -356,10 +356,6 @@
     "chansey": "chansey-1",
     "blissey": "blissey-1",
     "happiny": "happiny-1"
-  },
-  "blissey-84": {
-    "chansey": "chansey-2",
-    "blissey": "blissey-2"
   },
   "blitzle-85": {
     "blitzle": "blitzle-1",
@@ -691,12 +687,12 @@
     "clodsire": "clodsire-2"
   },
   "cloyster-162": {
-    "shellder": "shellder-1",
-    "cloyster": "cloyster-1"
+    "cloyster": "cloyster-1",
+    "shellder": "shellder-1"
   },
   "cloyster-163": {
-    "shellder": "shellder-2",
-    "cloyster": "cloyster-2"
+    "cloyster": "cloyster-2",
+    "shellder": "shellder-2"
   },
   "cofagrigus-164": {
     "yamask": "yamask-1",
@@ -784,8 +780,8 @@
     "crustle": "crustle-1"
   },
   "cubone-183": {
-    "cubone": "cubone-1",
-    "marowak": "marowak-1"
+    "marowak": "marowak-1",
+    "cubone": "cubone-1"
   },
   "corsola-184": {
     "corsola": "corsola-1",
@@ -853,12 +849,12 @@
     "delcatty": "delcatty-3"
   },
   "dewgong-199": {
-    "seel": "seel-1",
-    "dewgong": "dewgong-3"
+    "dewgong": "dewgong-3",
+    "seel": "seel-1"
   },
   "dewgong-200": {
-    "seel": "seel-3",
-    "dewgong": "dewgong-2"
+    "dewgong": "dewgong-2",
+    "seel": "seel-3"
   },
   "dewott-201": {
     "oshawott": "oshawott-1",
@@ -892,8 +888,8 @@
     "diglett": "diglett-alolan-1"
   },
   "dodrio-208": {
-    "doduo": "doduo-1",
-    "dodrio": "dodrio-1"
+    "dodrio": "dodrio-1",
+    "doduo": "doduo-1"
   },
   "donphan-209": {
     "phanpy": "phanpy-1",
@@ -989,12 +985,12 @@
     "inteleon": "inteleon-5"
   },
   "drowzee-229": {
-    "drowzee": "drowzee-1",
-    "hypno": "hypno-1"
+    "hypno": "hypno-1",
+    "drowzee": "drowzee-1"
   },
   "drowzee-230": {
-    "drowzee": "drowzee-2",
-    "hypno": "hypno-2"
+    "hypno": "hypno-2",
+    "drowzee": "drowzee-2"
   },
   "dubwool-231": {
     "wooloo": "wooloo-1",
@@ -1054,16 +1050,16 @@
     "manectric": "manectric-1"
   },
   "electrode-242": {
-    "voltorb": "voltorb-1",
-    "electrode": "electrode-1"
+    "electrode": "electrode-1",
+    "voltorb": "voltorb-1"
   },
   "electrode-243": {
-    "voltorb": "voltorb-hisuian-1",
-    "electrode": "electrode-hisuian-1"
+    "electrode": "electrode-hisuian-1",
+    "voltorb": "voltorb-hisuian-1"
   },
   "electrode-244": {
-    "voltorb": "voltorb-4",
-    "electrode": "electrode-4"
+    "electrode": "electrode-4",
+    "voltorb": "voltorb-4"
   },
   "emboar-245": {
     "tepig": "tepig-1",
@@ -1102,8 +1098,8 @@
     "meowstic": "meowstic-3"
   },
   "exeggcute-253": {
-    "exeggcute": "exeggcute-1",
-    "exeggutor": "exeggutor-1"
+    "exeggutor": "exeggutor-1",
+    "exeggcute": "exeggcute-1"
   },
   "exploud-254": {
     "whismur": "whismur-1",
@@ -1267,14 +1263,14 @@
     "garganacl": "garganacl-2"
   },
   "gastly-291": {
-    "gastly": "gastly-1",
+    "gengar": "gengar-1",
     "haunter": "haunter-1",
-    "gengar": "gengar-1"
+    "gastly": "gastly-1"
   },
   "gastly-292": {
-    "gastly": "gastly-2",
+    "gengar": "gengar-2",
     "haunter": "haunter-2",
-    "gengar": "gengar-2"
+    "gastly": "gastly-2"
   },
   "gastrodon-293": {
     "shellos": "shellos-1",
@@ -1293,12 +1289,12 @@
     "gastrodon": "gastrodon-sea-west-1"
   },
   "golem-297": {
-    "graveler": "graveler-1",
-    "golem": "golem-1"
+    "golem": "golem-1",
+    "graveler": "graveler-1"
   },
   "golem-298": {
-    "graveler": "graveler-alolan-1",
-    "golem": "golem-alolan-1"
+    "golem": "golem-alolan-1",
+    "graveler": "graveler-alolan-1"
   },
   "glameow-299": {
     "glameow": "glameow-1",
@@ -1455,24 +1451,24 @@
     "greedent": "greedent-2"
   },
   "grimer-338": {
-    "grimer": "grimer-1",
-    "muk": "muk-1"
+    "muk": "muk-1",
+    "grimer": "grimer-1"
   },
   "grimer-339": {
-    "grimer": "grimer-2",
-    "muk": "muk-2"
+    "muk": "muk-2",
+    "grimer": "grimer-2"
   },
   "grimer-340": {
-    "grimer": "grimer-3",
-    "muk": "muk-3"
+    "muk": "muk-3",
+    "grimer": "grimer-3"
   },
   "grimer-341": {
-    "grimer": "grimer-alolan-3",
-    "muk": "muk-alolan-1"
+    "muk": "muk-alolan-1",
+    "grimer": "grimer-alolan-3"
   },
   "grimer-342": {
-    "grimer": "grimer-7",
-    "muk": "muk-5"
+    "muk": "muk-5",
+    "grimer": "grimer-7"
   },
   "grookey-343": {
     "grookey": "grookey-1",
@@ -1551,14 +1547,14 @@
     "hippowdon": "hippowdon-1"
   },
   "hitmonchan-360": {
-    "hitmonlee": "hitmonlee-1",
     "hitmonchan": "hitmonchan-1",
+    "hitmonlee": "hitmonlee-1",
     "tyrogue": "tyrogue-1",
     "hitmontop": "hitmontop-1"
   },
   "hitmonchan-361": {
-    "hitmonlee": "hitmonlee-2",
     "hitmonchan": "hitmonchan-2",
+    "hitmonlee": "hitmonlee-2",
     "tyrogue": "tyrogue-2",
     "hitmontop": "hitmontop-2"
   },
@@ -1625,16 +1621,16 @@
     "kilowattrel": "kilowattrel-1"
   },
   "kingler-376": {
-    "krabby": "krabby-1",
-    "kingler": "kingler-1"
+    "kingler": "kingler-1",
+    "krabby": "krabby-1"
   },
   "kingler-377": {
-    "krabby": "krabby-2",
-    "kingler": "kingler-2"
+    "kingler": "kingler-2",
+    "krabby": "krabby-2"
   },
   "kingler-378": {
-    "krabby": "krabby-3",
-    "kingler": "kingler-3"
+    "kingler": "kingler-3",
+    "krabby": "krabby-3"
   },
   "klang-379": {
     "klink": "klink-1",
@@ -1646,12 +1642,12 @@
     "scizor": "scizor-1"
   },
   "koffing-381": {
-    "koffing": "koffing-1",
-    "weezing": "weezing-1"
+    "weezing": "weezing-1",
+    "koffing": "koffing-1"
   },
   "koffing-382": {
-    "koffing": "koffing-4",
-    "weezing": "weezing-4"
+    "weezing": "weezing-4",
+    "koffing": "koffing-4"
   },
   "kricketot-383": {
     "kricketot": "kricketot-1",
@@ -1764,14 +1760,14 @@
     "mabosstiff": "mabosstiff-2"
   },
   "machamp-409": {
-    "machop": "machop-1",
+    "machamp": "machamp-1",
     "machoke": "machoke-1",
-    "machamp": "machamp-1"
+    "machop": "machop-1"
   },
   "machamp-410": {
-    "machop": "machop-2",
+    "machamp": "machamp-2",
     "machoke": "machoke-2",
-    "machamp": "machamp-2"
+    "machop": "machop-2"
   },
   "magby-411": {
     "magmar": "magmar-1",
@@ -1787,8 +1783,8 @@
     "magcargo": "magcargo-2"
   },
   "magnemite-414": {
-    "magnemite": "magnemite-1",
     "magneton": "magneton-1",
+    "magnemite": "magnemite-1",
     "magnezone": "magnezone-1"
   },
   "mamoswine-415": {
@@ -2169,12 +2165,12 @@
     "polteageist": "polteageist-5"
   },
   "ponyta-508": {
-    "ponyta": "ponyta-1",
-    "rapidash": "rapidash-1"
+    "rapidash": "rapidash-1",
+    "ponyta": "ponyta-1"
   },
   "ponyta-509": {
-    "ponyta": "ponyta-galarian-1",
-    "rapidash": "rapidash-galarian-1"
+    "rapidash": "rapidash-galarian-1",
+    "ponyta": "ponyta-galarian-1"
   },
   "porygon-510": {
     "porygon": "porygon-1",
@@ -2237,8 +2233,8 @@
     "revavroom": "revavroom-2"
   },
   "rhydon-524": {
-    "rhyhorn": "rhyhorn-1",
     "rhydon": "rhydon-1",
+    "rhyhorn": "rhyhorn-1",
     "rhyperior": "rhyperior-1"
   },
   "runerigus-525": {
@@ -2403,18 +2399,6 @@
     "woobat": "woobat-3",
     "swoobat": "swoobat-3"
   },
-  "tentacool-562": {
-    "tentacool": "tentacool-1",
-    "tentacruel": "tentacruel-1"
-  },
-  "tentacool-563": {
-    "tentacool": "tentacool-2",
-    "tentacruel": "tentacruel-2"
-  },
-  "tentacool-564": {
-    "tentacool": "tentacool-3",
-    "tentacruel": "tentacruel-3"
-  },
   "tinkatink-565": {
     "tinkatink": "tinkatink-1",
     "tinkatuff": "tinkatuff-1",
@@ -2518,5 +2502,28 @@
   "cf42854e": {
     "ninetales": "ninetales-alolan-2",
     "vulpix": "vulpix-alolan-2"
+  },
+  "397f053c": {
+    "alakazam": "alakazam-2",
+    "kadabra": "kadabra-2",
+    "abra": "abra-2"
+  },
+  "6dee689c": {
+    "victreebel": "victreebel-2",
+    "weepinbell": "weepinbell-2",
+    "bellsprout": "bellsprout-2"
+  },
+  "068e4c33": {
+    "rapidash": "rapidash-3",
+    "ponyta": "ponyta-2"
+  },
+  "2b58a15f": {
+    "onix": "onix-2",
+    "steelix": "steelix-2"
+  },
+  "19068ada": {
+    "rhydon": "rhydon-2",
+    "rhyhorn": "rhyhorn-2",
+    "rhyperior": "rhyperior-2"
   }
 }

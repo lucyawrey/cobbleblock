@@ -7,25 +7,25 @@
       "id": "rhydon-1",
       "pokemon": "rhydon",
       "type": "pokemon",
-      "bucket": "common",
-      "weight": 0.19,
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:savanna"
+      ],
+      "bucket": "rare",
       "level": "42-49",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "#minecraft:acacia_logs",
-          "minecraft:acacia_leaves",
-          "#c:stones"
-        ]
-      }
+      "weight": 87.5
+    },
+    {
+      "id": "rhydon-2",
+      "pokemon": "rhydon",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:stone"
+      ],
+      "bucket": "rare",
+      "level": "42-49",
+      "weight": 87.5
     }
   ]
 }

@@ -7,23 +7,30 @@
       "id": "hypno-1",
       "pokemon": "hypno",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
       "bucket": "common",
-      "weight": 1,
       "level": "26-48",
-      "spawnablePositionType": "grounded",
+      "weight": 10,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "timeRange": "night",
-        "canSeeSky": true,
-        "neededNearbyBlocks": [
-          "#minecraft:beds",
-          "#cobblemon:gemstones"
-        ]
+        "timeRange": "night"
+      }
+    },
+    {
+      "id": "hypno-2",
+      "pokemon": "hypno",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:urban"
+      ],
+      "bucket": "common",
+      "level": "26-48",
+      "weight": 10,
+      "condition": {
+        "timeRange": "night"
       }
     }
   ]

@@ -7,24 +7,13 @@
       "id": "dodrio-1",
       "pokemon": "dodrio",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:savanna"
+      ],
       "bucket": "common",
-      "weight": 1,
       "level": "31-47",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "#minecraft:acacia_logs",
-          "minecraft:acacia_leaves"
-        ]
-      }
+      "weight": 1
     }
   ]
 }

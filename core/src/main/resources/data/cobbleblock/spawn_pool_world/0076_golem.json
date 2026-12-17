@@ -7,44 +7,25 @@
       "id": "golem-1",
       "pokemon": "golem",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:metal"
+      ],
       "bucket": "common",
-      "weight": 0.05,
       "level": "34-50",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "#minecraft:iron_ores"
-        ]
-      }
+      "weight": 0.5
     },
     {
-      "id": "golem-2",
-      "pokemon": "golem",
+      "id": "golem-alolan-1",
+      "pokemon": "golem alolan",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:metal"
+      ],
       "bucket": "common",
-      "weight": 0.05,
       "level": "34-50",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": false,
-        "neededNearbyBlocks": [
-          "#minecraft:iron_ores"
-        ]
-      }
+      "weight": 0.5
     }
   ]
 }

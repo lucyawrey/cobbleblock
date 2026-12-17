@@ -7,25 +7,25 @@
       "id": "weepinbell-1",
       "pokemon": "weepinbell",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:jungle"
+      ],
       "bucket": "common",
-      "weight": 0.95,
       "level": "21-39",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "#minecraft:jungle_logs",
-          "minecraft:jungle_leaves",
-          "minecraft:vine"
-        ]
-      }
+      "weight": 7.6
+    },
+    {
+      "id": "weepinbell-2",
+      "pokemon": "weepinbell",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:farm"
+      ],
+      "bucket": "common",
+      "level": "21-39",
+      "weight": 7.6
     }
   ]
 }

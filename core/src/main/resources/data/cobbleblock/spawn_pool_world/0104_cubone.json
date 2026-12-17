@@ -7,22 +7,30 @@
       "id": "cubone-1",
       "pokemon": "cubone",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:soul"
+      ],
       "bucket": "common",
-      "weight": 1.8,
       "level": "7-32",
-      "spawnablePositionType": "grounded",
+      "weight": 14.4,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
         "neededNearbyBlocks": [
-          "#minecraft:terracotta",
-          "minecraft:dead_bush",
-          "minecraft:soul_sand",
-          "minecraft:soul_soil",
           "minecraft:bone_block"
         ]
       }
+    },
+    {
+      "id": "cubone-region-bias-alola-1",
+      "pokemon": "cubone region_bias=alola",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:volcanic"
+      ],
+      "bucket": "common",
+      "level": "7-32",
+      "weight": 43.2
     }
   ]
 }

@@ -7,20 +7,15 @@
       "id": "magnemite-1",
       "pokemon": "magnemite",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:metal"
+      ],
       "bucket": "uncommon",
-      "weight": 84,
       "level": "8-33",
-      "spawnablePositionType": "grounded",
+      "weight": 420,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
         "neededNearbyBlocks": [
-          "minecraft:lightning_rod",
-          "minecraft:iron_block",
           "minecraft:copper_block",
           "minecraft:exposed_copper",
           "minecraft:weathered_copper",

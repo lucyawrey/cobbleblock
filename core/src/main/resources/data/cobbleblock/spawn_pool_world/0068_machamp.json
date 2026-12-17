@@ -7,46 +7,25 @@
       "id": "machamp-1",
       "pokemon": "machamp",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:urban"
+      ],
       "bucket": "common",
-      "weight": 0.03,
       "level": "36-51",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "#minecraft:wool",
-          "#cobblemon:concrete_blocks"
-        ]
-      }
+      "weight": 0.3
     },
     {
       "id": "machamp-2",
       "pokemon": "machamp",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:building"
+      ],
       "bucket": "common",
-      "weight": 0.03,
       "level": "36-51",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": false,
-        "neededNearbyBlocks": [
-          "#minecraft:wool",
-          "#cobblemon:concrete_blocks"
-        ]
-      }
+      "weight": 0.3
     }
   ]
 }

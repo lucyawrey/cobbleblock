@@ -55,5 +55,24 @@
     ],
     "properties": "mooshtank=red",
     "signatureBlocks": []
+  },
+  {
+    "id": "miltank-2",
+    "habitat": "plains",
+    "type": "ground",
+    "bucket": "common",
+    "weight": 6,
+    "level": "24-49",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
   }
 ]

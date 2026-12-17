@@ -7,46 +7,48 @@
       "id": "voltorb-1",
       "pokemon": "voltorb",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:redstone"
+      ],
       "bucket": "common",
-      "weight": 1.8,
       "level": "8-33",
-      "spawnablePositionType": "grounded",
+      "weight": 14.4,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
         "neededNearbyBlocks": [
-          "minecraft:lightning_rod",
           "#cobblemon:apricorns"
         ]
       }
     },
     {
-      "id": "voltorb-2",
-      "pokemon": "voltorb",
+      "id": "voltorb-hisuian-1",
+      "pokemon": "voltorb hisuian",
       "type": "pokemon",
-      "bucket": "common",
-      "weight": 1.8,
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:overworld"
+      ],
+      "bucket": "uncommon",
       "level": "8-33",
-      "spawnablePositionType": "grounded",
+      "weight": 736,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": false,
         "neededNearbyBlocks": [
-          "minecraft:lightning_rod",
-          "#cobblemon:apricorns"
+          "#cobblemon:apricorns",
+          "minecraft:tnt"
         ]
       }
+    },
+    {
+      "id": "voltorb-4",
+      "pokemon": "voltorb",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:urban"
+      ],
+      "bucket": "common",
+      "level": "8-33",
+      "weight": 14.4
     }
   ]
 }

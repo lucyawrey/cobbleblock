@@ -7,25 +7,30 @@
       "id": "kadabra-1",
       "pokemon": "kadabra",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:grassland"
+      ],
       "bucket": "rare",
-      "weight": 2.375,
       "level": "16-40",
-      "spawnablePositionType": "grounded",
+      "weight": 23.75,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "timeRange": "night",
-        "canSeeSky": true,
-        "neededNearbyBlocks": [
-          "minecraft:tall_grass",
-          "minecraft:short_grass",
-          "minecraft:fern",
-          "#cobblemon:gemstones"
-        ]
+        "timeRange": "night"
+      }
+    },
+    {
+      "id": "kadabra-2",
+      "pokemon": "kadabra",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
+      "bucket": "rare",
+      "level": "16-40",
+      "weight": 23.75,
+      "condition": {
+        "timeRange": "night"
       }
     }
   ]

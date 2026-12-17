@@ -7,23 +7,32 @@
       "id": "gastly-1",
       "pokemon": "gastly",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:dark_forest"
+      ],
       "bucket": "common",
-      "weight": 9,
       "level": "6-31",
-      "spawnablePositionType": "grounded",
+      "weight": 72,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
         "neededNearbyBlocks": [
-          "#minecraft:dark_oak_logs",
-          "minecraft:dark_oak_leaves",
-          "minecraft:peony",
-          "minecraft:lilac",
-          "minecraft:rose_bush",
-          "#cobblemon:mansion_blocks",
           "minecraft:netherrack"
         ]
+      }
+    },
+    {
+      "id": "gastly-2",
+      "pokemon": "gastly",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:soul"
+      ],
+      "bucket": "common",
+      "level": "6-31",
+      "weight": 72,
+      "condition": {
+        "timeRange": "night"
       }
     }
   ]

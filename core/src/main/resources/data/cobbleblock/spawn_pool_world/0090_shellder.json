@@ -7,16 +7,25 @@
       "id": "shellder-1",
       "pokemon": "shellder",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:fishing",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 9.5,
       "level": "6-31",
-      "spawnablePositionType": "fishing",
-      "condition": {
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": true
-      }
+      "weight": 95
+    },
+    {
+      "id": "shellder-2",
+      "pokemon": "shellder",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:seafloor",
+        "cobbleblock:reef"
+      ],
+      "bucket": "common",
+      "level": "6-31",
+      "weight": 9.5
     }
   ]
 }

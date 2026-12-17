@@ -36,5 +36,24 @@
     ],
     "properties": "hisuian",
     "signatureBlocks": []
+  },
+  {
+    "id": "typhlosion-2",
+    "habitat": "plains",
+    "type": "ground",
+    "bucket": "ultra-rare",
+    "weight": 1.2,
+    "level": "36-53",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
   }
 ]
