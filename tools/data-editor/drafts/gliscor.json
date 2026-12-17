@@ -1,0 +1,21 @@
+[
+  {
+    "id": "gliscor-1",
+    "habitat": "badlands",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 4.8,
+    "level": "38-51",
+    "timeRange": "night",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  }
+]

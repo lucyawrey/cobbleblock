@@ -7,25 +7,30 @@
       "id": "abra-1",
       "pokemon": "abra",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:grassland"
+      ],
       "bucket": "rare",
-      "weight": 7.5,
       "level": "6-31",
-      "spawnablePositionType": "grounded",
+      "weight": 75,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "timeRange": "night",
-        "canSeeSky": true,
-        "neededNearbyBlocks": [
-          "minecraft:tall_grass",
-          "minecraft:short_grass",
-          "minecraft:fern",
-          "#cobblemon:gemstones"
-        ]
+        "timeRange": "night"
+      }
+    },
+    {
+      "id": "abra-2",
+      "pokemon": "abra",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
+      "bucket": "rare",
+      "level": "6-31",
+      "weight": 75,
+      "condition": {
+        "timeRange": "night"
       }
     }
   ]

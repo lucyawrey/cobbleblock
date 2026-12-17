@@ -7,41 +7,37 @@
       "id": "krabby-1",
       "pokemon": "krabby",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:beach"
+      ],
       "bucket": "common",
-      "weight": 9,
       "level": "8-33",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "minecraft:sand",
-          "minecraft:sugar_cane",
-          "minecraft:seagrass",
-          "minecraft:kelp_plant"
-        ]
-      }
+      "weight": 27
     },
     {
       "id": "krabby-2",
       "pokemon": "krabby",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:fishing",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 9,
       "level": "8-33",
-      "spawnablePositionType": "fishing",
-      "condition": {
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": true
-      }
+      "weight": 90
+    },
+    {
+      "id": "krabby-3",
+      "pokemon": "krabby",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:seafloor",
+        "cobbleblock:reef"
+      ],
+      "bucket": "common",
+      "level": "8-33",
+      "weight": 9
     }
   ]
 }

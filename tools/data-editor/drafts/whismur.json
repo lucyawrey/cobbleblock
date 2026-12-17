@@ -1,0 +1,21 @@
+[
+  {
+    "id": "whismur-1",
+    "habitat": "deep_dark",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 42,
+    "level": "1-24",
+    "timeRange": "any",
+    "dark": true,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  }
+]

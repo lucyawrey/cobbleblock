@@ -1,0 +1,59 @@
+[
+  {
+    "id": "medicham-1",
+    "habitat": "stone",
+    "type": "ground",
+    "bucket": "common",
+    "weight": 1,
+    "level": "37-43",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  },
+  {
+    "id": "medicham-2",
+    "habitat": "cave",
+    "type": "ground",
+    "bucket": "common",
+    "weight": 1,
+    "level": "37-43",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  },
+  {
+    "id": "medicham-3",
+    "habitat": "ruins",
+    "type": "ground",
+    "properties": "",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "bucket": "common",
+    "weight": 30,
+    "level": "37-43",
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "signatureBlocks": []
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "condition": {
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "neededNearbyBlocks": [
+      "minecraft:composter",
+      "farmersdelight:organic_compost",
+      "minecraft:beehive",
+      "minecraft:bee_nest",
+      "minecraft:honey_block",
+      "minecraft:honeycomb_block",
+      "#minecraft:crops",
+      "farmersdelight:rich_soil",
+      "minecraft:hay_block",
+      "#cobblemon:berries"
+    ],
+    "neededBaseBlocks": [
+      "minecraft:composter",
+      "farmersdelight:organic_compost",
+      "minecraft:beehive",
+      "minecraft:bee_nest",
+      "minecraft:honey_block",
+      "minecraft:honeycomb_block",
+      "#minecraft:crops",
+      "farmersdelight:rich_soil",
+      "minecraft:hay_block",
+      "#cobblemon:berries"
+    ]
+  }
+}

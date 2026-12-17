@@ -7,46 +7,30 @@
       "id": "farfetchd-1",
       "pokemon": "farfetchd",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 10,
       "level": "13-38",
-      "spawnablePositionType": "grounded",
+      "weight": 10,
       "condition": {
-        "neededBaseBlocks": [
-          "#minecraft:leaves",
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
         "neededNearbyBlocks": [
           "cobblemon:medicinal_leek"
         ]
       }
     },
     {
-      "id": "farfetchd-2",
-      "pokemon": "farfetchd",
+      "id": "farfetchd-galarian-1",
+      "pokemon": "farfetchd galarian",
       "type": "pokemon",
-      "bucket": "common",
-      "weight": 10,
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:forest"
+      ],
+      "bucket": "rare",
       "level": "13-38",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "cobblemon:medicinal_leek"
-        ]
-      }
+      "weight": 70
     }
   ]
 }

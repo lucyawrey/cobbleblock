@@ -7,43 +7,30 @@
       "id": "marowak-1",
       "pokemon": "marowak",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:soul"
+      ],
       "bucket": "common",
-      "weight": 0.2,
       "level": "28-43",
-      "spawnablePositionType": "grounded",
+      "weight": 1.6,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
         "neededNearbyBlocks": [
-          "#minecraft:terracotta",
-          "minecraft:dead_bush",
-          "minecraft:soul_sand",
-          "minecraft:soul_soil",
           "minecraft:bone_block"
         ]
       }
     },
     {
-      "id": "marowak-2",
-      "pokemon": "marowak",
+      "id": "marowak-alolan-1",
+      "pokemon": "marowak alolan",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:volcanic"
+      ],
       "bucket": "common",
-      "weight": 0.2,
       "level": "28-43",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "neededNearbyBlocks": [
-          "#minecraft:terracotta",
-          "minecraft:dead_bush",
-          "minecraft:soul_sand",
-          "minecraft:soul_soil",
-          "minecraft:bone_block"
-        ]
-      }
+      "weight": 4.8
     }
   ]
 }

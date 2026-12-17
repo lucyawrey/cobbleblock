@@ -7,37 +7,42 @@
       "id": "weezing-1",
       "pokemon": "weezing",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:soul"
+      ],
       "bucket": "common",
-      "weight": 0.2,
       "level": "35-49",
-      "spawnablePositionType": "grounded",
+      "weight": 1.6,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
         "neededNearbyBlocks": [
-          "minecraft:smoker",
-          "#minecraft:campfires"
+          "minecraft:smoker"
         ]
       }
     },
     {
-      "id": "weezing-2",
+      "id": "weezing-galarian-1",
+      "pokemon": "weezing galarian",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
+      "bucket": "common",
+      "level": "35-49",
+      "weight": 1.6
+    },
+    {
+      "id": "weezing-4",
       "pokemon": "weezing",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:urban"
+      ],
       "bucket": "common",
-      "weight": 0.2,
       "level": "35-49",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "neededNearbyBlocks": [
-          "minecraft:smoker",
-          "#minecraft:campfires"
-        ]
-      }
+      "weight": 1.6
     }
   ]
 }

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "munna-1",
+    "habitat": "gemstones",
+    "type": "ground",
+    "bucket": "common",
+    "weight": 95,
+    "level": "4-29",
+    "timeRange": "night",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  },
+  {
+    "id": "munna-2",
+    "habitat": "urban",
+    "type": "ground",
+    "properties": "",
+    "timeRange": "night",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "bucket": "common",
+    "weight": 95,
+    "level": "4-29",
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "signatureBlocks": []
+  }
+]

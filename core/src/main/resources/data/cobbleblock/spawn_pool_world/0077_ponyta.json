@@ -7,28 +7,42 @@
       "id": "ponyta-1",
       "pokemon": "ponyta",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:grassland"
+      ],
       "bucket": "uncommon",
-      "weight": 5.04,
       "level": "16-41",
-      "spawnablePositionType": "grounded",
+      "weight": 5.04,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
         "neededNearbyBlocks": [
-          "minecraft:tall_grass",
-          "minecraft:short_grass",
-          "minecraft:fern",
-          "minecraft:shroomlight",
-          "minecraft:crimson_nylium",
-          "minecraft:warped_nylium",
-          "#minecraft:crimson_stems",
-          "#minecraft:warped_stems",
-          "minecraft:nether_wart_block",
-          "minecraft:warped_wart_block",
           "minecraft:netherrack"
         ]
       }
+    },
+    {
+      "id": "ponyta-galarian-1",
+      "pokemon": "ponyta galarian",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:flower_field"
+      ],
+      "bucket": "uncommon",
+      "level": "16-41",
+      "weight": 42
+    },
+    {
+      "id": "ponyta-2",
+      "pokemon": "ponyta galarian",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
+      "bucket": "uncommon",
+      "level": "16-41",
+      "weight": 42
     }
   ]
 }

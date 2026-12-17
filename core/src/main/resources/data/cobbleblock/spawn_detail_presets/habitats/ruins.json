@@ -1,0 +1,21 @@
+{
+  "condition": {
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "neededNearbyBlocks": [
+      "#minecraft:stone_bricks",
+      "minecraft:mossy_cobblestone",
+      "minecraft:chiseled_sandstone",
+      "minecraft:cut_sandstone",
+      "minecraft:chiseled_tuff"
+    ],
+    "neededBaseBlocks": [
+      "#minecraft:stone_bricks",
+      "minecraft:mossy_cobblestone",
+      "minecraft:chiseled_sandstone",
+      "minecraft:cut_sandstone",
+      "minecraft:chiseled_tuff"
+    ]
+  }
+}

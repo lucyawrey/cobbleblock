@@ -1,0 +1,21 @@
+[
+  {
+    "id": "charcadet-1",
+    "habitat": "nether_fortress",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 736,
+    "level": "1-26",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  }
+]

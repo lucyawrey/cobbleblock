@@ -1,0 +1,21 @@
+[
+  {
+    "id": "exploud-1",
+    "habitat": "deep_dark",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 0.8,
+    "level": "40-49",
+    "timeRange": "any",
+    "dark": true,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  }
+]

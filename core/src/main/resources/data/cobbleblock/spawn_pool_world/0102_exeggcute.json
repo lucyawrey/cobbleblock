@@ -7,27 +7,25 @@
       "id": "exeggcute-1",
       "pokemon": "exeggcute",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:forest"
+      ],
       "bucket": "common",
-      "weight": 1.9,
       "level": "8-33",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "#minecraft:jungle_logs",
-          "minecraft:jungle_leaves",
-          "minecraft:vine",
-          "#minecraft:acacia_logs",
-          "minecraft:acacia_leaves"
-        ]
-      }
+      "weight": 9.5
+    },
+    {
+      "id": "exeggcute-region-bias-alola-1",
+      "pokemon": "exeggcute region_bias=alola",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:beach"
+      ],
+      "bucket": "uncommon",
+      "level": "8-33",
+      "weight": 46
     }
   ]
 }

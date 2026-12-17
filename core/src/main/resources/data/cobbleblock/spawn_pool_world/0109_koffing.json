@@ -7,37 +7,42 @@
       "id": "koffing-1",
       "pokemon": "koffing",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:soul"
+      ],
       "bucket": "common",
-      "weight": 1.8,
       "level": "9-34",
-      "spawnablePositionType": "grounded",
+      "weight": 14.4,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
         "neededNearbyBlocks": [
-          "minecraft:smoker",
-          "#minecraft:campfires"
+          "minecraft:smoker"
         ]
       }
     },
     {
-      "id": "koffing-2",
+      "id": "koffing-region-bias-galar-1",
+      "pokemon": "koffing region_bias=galar",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
+      "bucket": "common",
+      "level": "9-34",
+      "weight": 14.4
+    },
+    {
+      "id": "koffing-4",
       "pokemon": "koffing",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:urban"
+      ],
       "bucket": "common",
-      "weight": 1.8,
       "level": "9-34",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "neededNearbyBlocks": [
-          "minecraft:smoker",
-          "#minecraft:campfires"
-        ]
-      }
+      "weight": 14.4
     }
   ]
 }

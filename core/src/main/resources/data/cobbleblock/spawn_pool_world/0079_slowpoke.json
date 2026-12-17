@@ -7,40 +7,25 @@
       "id": "slowpoke-1",
       "pokemon": "slowpoke",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:beach"
+      ],
       "bucket": "common",
-      "weight": 5.4,
       "level": "7-32",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "minecraft:sand",
-          "minecraft:sugar_cane",
-          "minecraft:water"
-        ]
-      }
+      "weight": 54
     },
     {
       "id": "slowpoke-2",
       "pokemon": "slowpoke",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:fishing",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 5.4,
       "level": "7-32",
-      "spawnablePositionType": "fishing",
-      "condition": {
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": true
-      },
+      "weight": 18,
       "weightMultipliers": [
         {
           "multiplier": 3,
@@ -56,6 +41,18 @@
           }
         }
       ]
+    },
+    {
+      "id": "slowpoke-galarian-1",
+      "pokemon": "slowpoke galarian",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
+      "bucket": "common",
+      "level": "7-32",
+      "weight": 54
     }
   ]
 }

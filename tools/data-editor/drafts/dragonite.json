@@ -1,0 +1,78 @@
+[
+  {
+    "id": "dragonite-1",
+    "habitat": "reef",
+    "type": "ground",
+    "bucket": "rare",
+    "weight": 2.5,
+    "level": "55-60",
+    "timeRange": "any",
+    "dark": true,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  },
+  {
+    "id": "dragonite-2",
+    "habitat": "reef",
+    "type": "dive",
+    "bucket": "common",
+    "weight": 100,
+    "level": "55-60",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  },
+  {
+    "id": "dragonite-3",
+    "habitat": "overworld",
+    "type": "fishing",
+    "bucket": "rare",
+    "weight": 2.5,
+    "level": "55-60",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  },
+  {
+    "id": "dragonite-4",
+    "habitat": "ruins",
+    "type": "dive",
+    "properties": "",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "bucket": "common",
+    "weight": 100,
+    "level": "55-60",
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "signatureBlocks": []
+  }
+]

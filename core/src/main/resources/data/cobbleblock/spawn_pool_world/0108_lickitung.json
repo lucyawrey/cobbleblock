@@ -7,26 +7,13 @@
       "id": "lickitung-1",
       "pokemon": "lickitung",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:grassland"
+      ],
       "bucket": "uncommon",
-      "weight": 1.68,
       "level": "14-39",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "#minecraft:wool",
-          "#cobblemon:concrete_blocks",
-          "minecraft:tall_grass",
-          "minecraft:short_grass"
-        ]
-      }
+      "weight": 16.8
     }
   ]
 }

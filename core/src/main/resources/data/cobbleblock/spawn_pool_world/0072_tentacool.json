@@ -7,56 +7,37 @@
       "id": "tentacool-1",
       "pokemon": "tentacool",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:surf",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 9,
       "level": "9-34",
-      "spawnablePositionType": "surface",
-      "condition": {
-        "fluid": "#minecraft:water",
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": true,
-        "neededNearbyBlocks": [
-          "minecraft:seagrass",
-          "minecraft:kelp_plant"
-        ]
-      }
+      "weight": 27
     },
     {
       "id": "tentacool-2",
       "pokemon": "tentacool",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:dive",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 9,
       "level": "9-34",
-      "spawnablePositionType": "submerged",
-      "condition": {
-        "fluid": "#minecraft:water",
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": true,
-        "neededNearbyBlocks": [
-          "minecraft:seagrass",
-          "minecraft:kelp_plant"
-        ]
-      }
+      "weight": 45
     },
     {
       "id": "tentacool-3",
       "pokemon": "tentacool",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:fishing",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 9,
       "level": "9-34",
-      "spawnablePositionType": "fishing",
-      "condition": {
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": true
-      }
+      "weight": 90
     }
   ]
 }

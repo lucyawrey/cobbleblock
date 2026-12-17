@@ -7,28 +7,25 @@
       "id": "grimer-1",
       "pokemon": "grimer",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:surf",
+        "cobbleblock:overworld"
+      ],
       "bucket": "uncommon",
-      "weight": 1.68,
       "level": "8-33",
-      "spawnablePositionType": "surface",
-      "condition": {
-        "fluid": "#minecraft:water",
-        "neededNearbyBlocks": [
-          "minecraft:water",
-          "minecraft:composter",
-          "farmersdelight:organic_compost"
-        ]
-      }
+      "weight": 13.44
     },
     {
       "id": "grimer-2",
       "pokemon": "grimer",
       "type": "pokemon",
-      "bucket": "uncommon",
-      "weight": 1.68,
+      "presets": [
+        "cobbleblock:fishing",
+        "cobbleblock:overworld"
+      ],
+      "bucket": "common",
       "level": "8-33",
-      "spawnablePositionType": "fishing",
-      "condition": {},
+      "weight": 18,
       "weightMultipliers": [
         {
           "multiplier": 3,
@@ -49,20 +46,61 @@
       "id": "grimer-3",
       "pokemon": "grimer",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:farm"
+      ],
       "bucket": "uncommon",
-      "weight": 1.68,
       "level": "8-33",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "neededNearbyBlocks": [
-          "minecraft:water",
-          "minecraft:composter",
-          "farmersdelight:organic_compost"
-        ]
-      }
+      "weight": 1.68
+    },
+    {
+      "id": "grimer-alolan-1",
+      "pokemon": "grimer alolan",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:surf",
+        "cobbleblock:overworld"
+      ],
+      "bucket": "uncommon",
+      "level": "8-33",
+      "weight": 1.68
+    },
+    {
+      "id": "grimer-alolan-2",
+      "pokemon": "grimer alolan",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:fishing",
+        "cobbleblock:overworld"
+      ],
+      "bucket": "uncommon",
+      "level": "8-33",
+      "weight": 1.68
+    },
+    {
+      "id": "grimer-alolan-3",
+      "pokemon": "grimer alolan",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:farm"
+      ],
+      "bucket": "uncommon",
+      "level": "8-33",
+      "weight": 13.44
+    },
+    {
+      "id": "grimer-7",
+      "pokemon": "grimer alolan",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:urban"
+      ],
+      "bucket": "uncommon",
+      "level": "8-33",
+      "weight": 13.44
     }
   ]
 }

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "steelix-1",
+    "habitat": "volcanic",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 4.8,
+    "level": "34-51",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  },
+  {
+    "id": "steelix-2",
+    "habitat": "cave",
+    "type": "ground",
+    "bucket": "uncommon",
+    "weight": 4.8,
+    "level": "34-51",
+    "timeRange": "any",
+    "dark": false,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  }
+]

@@ -7,23 +7,32 @@
       "id": "gengar-1",
       "pokemon": "gengar",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:dark_forest"
+      ],
       "bucket": "common",
-      "weight": 0.05,
       "level": "36-50",
-      "spawnablePositionType": "grounded",
+      "weight": 0.4,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
         "neededNearbyBlocks": [
-          "#minecraft:dark_oak_logs",
-          "minecraft:dark_oak_leaves",
-          "minecraft:peony",
-          "minecraft:lilac",
-          "minecraft:rose_bush",
-          "#cobblemon:mansion_blocks",
           "minecraft:netherrack"
         ]
+      }
+    },
+    {
+      "id": "gengar-2",
+      "pokemon": "gengar",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:soul"
+      ],
+      "bucket": "common",
+      "level": "36-50",
+      "weight": 0.4,
+      "condition": {
+        "timeRange": "night"
       }
     }
   ]

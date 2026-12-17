@@ -7,40 +7,25 @@
       "id": "slowbro-1",
       "pokemon": "slowbro",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:beach"
+      ],
       "bucket": "common",
-      "weight": 0.45,
       "level": "37-49",
-      "spawnablePositionType": "grounded",
-      "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "minSkyLight": 8,
-        "maxSkyLight": 15,
-        "neededNearbyBlocks": [
-          "minecraft:sand",
-          "minecraft:sugar_cane",
-          "minecraft:water"
-        ]
-      }
+      "weight": 4.5
     },
     {
       "id": "slowbro-2",
       "pokemon": "slowbro",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:fishing",
+        "cobbleblock:overworld"
+      ],
       "bucket": "common",
-      "weight": 0.45,
       "level": "37-49",
-      "spawnablePositionType": "fishing",
-      "condition": {
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "canSeeSky": true
-      },
+      "weight": 1.5,
       "weightMultipliers": [
         {
           "multiplier": 3,
@@ -56,6 +41,18 @@
           }
         }
       ]
+    },
+    {
+      "id": "slowbro-galarian-1",
+      "pokemon": "slowbro galarian",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
+      "bucket": "common",
+      "level": "37-49",
+      "weight": 4.5
     }
   ]
 }

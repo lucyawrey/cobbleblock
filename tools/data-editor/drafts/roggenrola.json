@@ -1,0 +1,21 @@
+[
+  {
+    "id": "roggenrola-1",
+    "habitat": "deep_dark",
+    "type": "ground",
+    "bucket": "common",
+    "weight": 90,
+    "level": "3-28",
+    "timeRange": "any",
+    "dark": true,
+    "weather": "any",
+    "moonPhases": [],
+    "lureBoosts": [
+      1,
+      1,
+      1
+    ],
+    "properties": "",
+    "signatureBlocks": []
+  }
+]

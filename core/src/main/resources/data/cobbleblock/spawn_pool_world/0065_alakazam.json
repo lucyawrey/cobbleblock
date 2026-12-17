@@ -7,25 +7,30 @@
       "id": "alakazam-1",
       "pokemon": "alakazam",
       "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:grassland"
+      ],
       "bucket": "rare",
-      "weight": 0.125,
       "level": "35-50",
-      "spawnablePositionType": "grounded",
+      "weight": 1.25,
       "condition": {
-        "neededBaseBlocks": [
-          "#cobblemon:natural"
-        ],
-        "dimensions": [
-          "minecraft:overworld"
-        ],
-        "timeRange": "night",
-        "canSeeSky": true,
-        "neededNearbyBlocks": [
-          "minecraft:tall_grass",
-          "minecraft:short_grass",
-          "minecraft:fern",
-          "#cobblemon:gemstones"
-        ]
+        "timeRange": "night"
+      }
+    },
+    {
+      "id": "alakazam-2",
+      "pokemon": "alakazam",
+      "type": "pokemon",
+      "presets": [
+        "cobbleblock:ground",
+        "cobbleblock:gemstones"
+      ],
+      "bucket": "rare",
+      "level": "35-50",
+      "weight": 1.25,
+      "condition": {
+        "timeRange": "night"
       }
     }
   ]
